@@ -9,6 +9,7 @@ function AlbumProvider({ children }) {
     Array.from({ length: 30 }, () => createRandomAlbum()),
   );
   const [searchQuery, setSearchQuery] = useState("");
+  const [userName, setUserName] = useState("");
 
   function handleAddAlbum(album) {
     setAlbums((albums) => [album, ...albums]);
@@ -35,6 +36,8 @@ function AlbumProvider({ children }) {
         onClearAlbum: handleClearAlbum,
         searchQuery,
         setSearchQuery,
+        userName,
+        setUserName,
       }}
     >
       {children}

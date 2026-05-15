@@ -1,4 +1,5 @@
 import React from "react";
+import UIMode from "./UIMode";
 
 export default function Header() {
   return (
@@ -6,11 +7,10 @@ export default function Header() {
       <h1 className="font-medium text-3xl">
         album<span className="font-display font-bold italic">Context</span>
       </h1>
-   
-      {/* <div className="flex items-center gap-3">
-        <h1>How should we call you?</h1>
-        <input className="border rounded-md" type="text" />
-      </div> */}
+      <div className="w-[56%] bg-primary-light-100 h-0.5 "></div>
+      <div>
+        <UIMode />
+      </div>
     </div>
   );
 }

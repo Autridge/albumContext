@@ -9,13 +9,11 @@ import AlbumQuery from "./components/AlbumQuery";
 export default function App() {
   return (
     <div>
-      <AlbumProvider>
-        <Header />
-        <Greetings />
-        <AddAlbum />
-        <AlbumQuery />
-        <AlbumList />
-      </AlbumProvider>
+      <Header />
+      <Greetings />
+      <AddAlbum />
+      <AlbumQuery />
+      <AlbumList />
     </div>
   );
 }

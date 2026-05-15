@@ -10,6 +10,8 @@ interface AlbumContextValue {
   onClearAlbum: () => void;
   searchQuery: string;
   setSearchQuery: () => void;
+  userName: string;
+  setUserName: React.Dispatch<React.SetStateAction<string>>;
 }
 
 export type { Album, AlbumContextValue };
