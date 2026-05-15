@@ -1,7 +1,7 @@
 import { useAlbums } from "../context/AlbumContext";
 
 export default function AlbumQuery() {
-  const { albums } = useAlbums();
+  const { albums, searchQuery, setSearchQuery } = useAlbums();
 
   return (
     <div className="flex mx-10 justify-between">
@@ -9,9 +9,10 @@ export default function AlbumQuery() {
         <input
           className="w-100"
           type="text"
+          value={searchQuery}
+          onChange={(e) => setSearchQuery(e.target.value)}
           placeholder="Search for album here"
         />
-        <button>Search</button>
       </div>
       <div>
         <h1 className="text-xl">

@@ -8,6 +8,7 @@ function AlbumProvider({ children }) {
   const [albums, setAlbums] = useState(() =>
     Array.from({ length: 30 }, () => createRandomAlbum()),
   );
+  const [searchQuery, setSearchQuery] = useState("");
 
   function handleAddAlbum(album) {
     setAlbums((albums) => [album, ...albums]);
@@ -16,12 +17,24 @@ function AlbumProvider({ children }) {
   function handleClearAlbum() {
     setAlbums([]);
   }
+
+  const searchAlbum =
+    searchQuery.length > 2
+      ? albums.filter((album) => {
+          return `${album.title}${album.artist}`
+            .toLowerCase()
+            .includes(searchQuery.toLowerCase());
+        })
+      : albums;
+
   return (
     <AlbumContext.Provider
       value={{
-        albums,
+        albums: searchAlbum,
         onAddAlbum: handleAddAlbum,
         onClearAlbum: handleClearAlbum,
+        searchQuery,
+        setSearchQuery,
       }}
     >
       {children}
