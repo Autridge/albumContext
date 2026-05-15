@@ -4,6 +4,6 @@ export default function createRandomAlbum() {
     title: faker.music.album(),
     artist: faker.music.artist(),
     genre: faker.music.genre(),
-    song: faker.music.songName,
+    song: faker.music.songName(),
   };
 }

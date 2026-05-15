@@ -4,7 +4,7 @@
   --font-sans: "Google Sans", sans-serif;
   --font-display: "Playfair Display", serif;
 
-  --color-primary: #ffffff;
+  --color-primary: #f8fafc;
   --color-primary-dark: #161616;
   --color-primary-light-50: #f1f1f1;
   --color-primary-light-100: #f2f2f2;
@@ -31,6 +31,15 @@
     letter-spacing: -0.025em;
   }
   section {
-    padding: 0 50rem;
+    padding: 0 10rem;
+  }
+}
+
+@layer components {
+  input {
+    @apply h-10 p-2 border bg-primary-light-100 border-primary-light-100  rounded-md focus:outline focus:outline-primary-light-200;
+  }
+  button {
+    @apply bg-primary-dark rounded-md h-8 px-2 text-primary transition-all cursor-pointer hover:tracking-wider;
   }
 }
