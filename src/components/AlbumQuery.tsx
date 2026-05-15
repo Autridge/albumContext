@@ -16,7 +16,10 @@ export default function AlbumQuery() {
       </div>
       <div>
         <h1 className="text-xl">
-          {albums.length} <span className="font-display italic">albums</span>
+          {albums.length}{" "}
+          <span className="font-display italic">
+            {albums.length > 1 ? "albums" : "album"} found
+          </span>
         </h1>
       </div>
     </div>
